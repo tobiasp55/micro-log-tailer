@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micro-log-tailer"
+version = "0.2.9"
+description = "Lightweight Python CLI utility (f698d7) for log tailer with clean stdout formatting."
+authors = [{ name = "tobiasp55" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+log-tailer = "log_tailer.cli:main"
