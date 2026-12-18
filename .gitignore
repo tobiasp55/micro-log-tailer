@@ -1,0 +1,11 @@
+# tobiasp55 local ignores (f698d7)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
